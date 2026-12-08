@@ -1,34 +1,37 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Djounkam%20Pandong%20Geraud%20Bryand&fontSize=40&fontColor=ffffff&desc=Software%20Engineer%20%E2%80%94%20Yaound%C3%A9,%20Cameroon&descSize=16&descAlignY=65" alt="header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Djounkam%20Pandong%20Geraud%20Bryand&fontSize=40&fontColor=ffffff&desc=Software%20Engineering%20and%20DevOps%20%E2%80%94%20Yaound%C3%A9,%20Cameroon&descSize=16&descAlignY=65" alt="header banner"/>
 
-![Javascript](https://img.shields.io/badge/JavaScript-FCC624?style=flat&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Web](https://img.shields.io/badge/Web-E34F26?style=flat&logo=html5&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=flat&logo=hackthebox&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 </div>
 
 ---
 
 Software engineer (Licence Technologique, Génie Logiciel) based in Yaoundé,
-Cameroon. Most of my time outside coursework goes into two things: small
-Bash tools that remove friction from my own workflow, and a self-taught
-cybersecurity curriculum I'm working through one phase at a time.
+Cameroon, and currently a Master Recherche student at the École Nationale
+Supérieure Polytechnique de Yaoundé (ENSPY). Most of my time outside coursework
+goes into two things: small Bash tools that remove friction from my own
+workflow, and a self-taught cybersecurity curriculum I'm working through one
+phase at a time.
 
-Longer term, I'm aiming for a research-track Master's abroad, so a good chunk
-of what I build here doubles as proof of work for that.
+Longer term, I'm aiming for a research career, so a good chunk of what I build
+here doubles as proof of work for that.
 
 ## What I work with
 
 [#what-i-work-with](#what-i-work-with)
 
-**Languages** — Javascript and Bash for tooling; reaching for the one that fits
-instead of the one I know best.
+**Languages** — Python, Bash and R; reaching for the one that fits instead of
+the one I know best.
 
-**Systems & security** — Linux internals, networking fundamentals, and a
-structured path through offensive/defensive security, OSINT and forensics.
+**Systems & security** — Linux 24.04 LTS, ufw, Proton VPN, SSH keys access.
 
 **Workflow** — Git for everything, a terminal setup I keep tweaking more than
 is strictly necessary.
@@ -42,7 +45,10 @@ directory-bookmark navigator so I stop retyping the same `cd` paths, and a
 project-scaffolding dispatcher that sets up boilerplate based on the language
 I tell it.
 
-**[AGCE](https://github.com/Bryand237/AGCE.git)** — Career management application for University of Ngaoundéré teaching staff.
+**[inf4117-regionet](https://github.com/Bryand237/inf4117-regionet.git)** — Hands-on networking lab project
+that simulates an operator's VPN services (IPsec/IKEv2, GRE, L3VPN, SR-MPLS and
+TI-LFA) with GNS3, Docker, FRRouting and strongSwan. Each lab ends with an
+observable proof: a command output or a Wireshark capture.
 
 ## How I work
 
@@ -57,19 +63,19 @@ I tell it.
 [#currently](#currently)
 
 - 🎓 Finishing a Licence Technologique in Génie Logiciel at IUT de Ngaoundéré.
-- 🔐 Working through a self-taught, phase-by-phase cybersecurity program.
-- 🌍 Looking into research-track Master's programs abroad.
+- 🔬 Pursuing a Master Recherche at ENSPY, building the research and engineering foundations for a research career.
+- 🌐 Doing hands-on networking labs: simulating VPNs and operator networks with GNS3, FRRouting and strongSwan.
 
 ## 📊 Activity
 
 [#-activity](#-activity)
 
 <p align="center">
-  <img height="160" src="https://gh-profile-stats.zli39uclan.workers.dev/stats?username=Bryand237&accent=6f42c1&cell=square&hide_border=true"/>
-  <img height="160" src="https://gh-profile-stats.zli39uclan.workers.dev/top-langs?username=Bryand237&accent=6f42c1&cell=square&hide_border=true"/>
+  <img height="160" src="./assets/stats.svg" alt="GitHub stats"/>
+  <img height="160" src="./assets/top-langs.svg" alt="Top languages"/>
 </p>
 <p align="center">
-  <img width="720" src="https://gh-profile-stats.zli39uclan.workers.dev/activity?username=Bryand237&accent=6f42c1&cell=square&hide_border=true"/>
+  <img width="720" src="./assets/activity-graph.svg" alt="Contribution activity graph"/>
 </p>
 
 
