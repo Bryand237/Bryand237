@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Djounkam%20Pandong%20Geraud%20Bryand&fontSize=40&fontColor=ffffff&desc=Software%20Engineering%20and%20DevOps%20%E2%80%94%20Yaound%C3%A9,%20Cameroon&descSize=16&descAlignY=65" alt="header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Djounkam%20Pandong%20Geraud%20Bryand&fontSize=40&fontColor=ffffff&desc=Software%20Engineering%20and%20Network%20Analyst%20%E2%80%94%20Yaound%C3%A9,%20Cameroon&descSize=16&descAlignY=65" alt="header banner"/>
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
